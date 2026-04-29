@@ -1,0 +1,6 @@
+cd d:\Projects\recognition_AI\src
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install django djangorestframework django-cors-headers torch torchvision pillow numpy tqdm matplotlib
+python manage.py migrate
+python manage.py runserver
